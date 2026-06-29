@@ -1,0 +1,226 @@
+body {
+  background: rgb(18, 16, 13);
+  color: white;
+  font-family: "Work Sans", sans-serif;
+}
+
+/******************************************************************/
+/******************************************************************/
+.contador-compra {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+}
+
+.linea {
+  height: 1px;
+  border: none;
+  background-color: #3e3e3e;
+  margin: 0;
+}
+/******************************************************************/
+/******************************************************************/
+.pantalla-curva {
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+}
+.pantalla-curva svg {
+  width: 100%;
+  max-width: 750%;
+  height: auto;
+}
+
+.asiento {
+  width: 24px;
+  height: 24px;
+
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: 0.2s;
+}
+
+.disponible {
+  background: white;
+}
+
+.ocupado {
+  background: #666;
+
+  cursor: not-allowed;
+}
+
+.seleccionado {
+  background: #00bfff;
+}
+
+.contenedor-sala {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+#mapa-asientos {
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.letra {
+  width: 20px;
+  color: white;
+  text-align: center;
+}
+
+.espacio {
+  width: 24px;
+  height: 24px;
+}
+
+.espacio {
+  visibility: hidden;
+}
+
+.disponible {
+  background: #fff;
+  cursor: pointer;
+}
+
+.ocupado {
+  background: #666;
+}
+
+.silla {
+  background: #3498db;
+}
+
+.acompanante {
+  background: #2ecc71;
+}
+
+.contenedor-secciones {
+  width: auto;
+  height: 80px;
+  border: 1px solid green;
+  margin: 30px 10px;
+  display: flex;
+  justify-content: center;
+}
+.leyenda {
+  max-width: 600px;
+  width: 100%;
+
+  background-color: rgb(62, 62, 62, 0.4);
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contenedor-info {
+  background-color: rgb(62, 62, 62, 0.4);
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+  width: 100%;
+  align-items: center;
+  padding: 10px 15px;
+}
+.info-imagen img {
+  width: 80px;
+  height: 120px;
+  border-radius: 8px;
+}
+.info-pelicula {
+  flex-wrap: wrap;
+}
+.sala {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  background-color: rgb(255, 144, 0, 0.6);
+  border-radius: 8px;
+  padding: 5px 5px;
+}
+.formato {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  background-color: rgb(255, 144, 0, 0.6);
+  border-radius: 8px;
+  padding: 5px 5px;
+}
+.asiento-seleccionado {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  background-color: rgb(255, 144, 0, 0.6);
+  border-radius: 8px;
+  padding: 5px 5px;
+}
+
+.informacion {
+  width: 100%;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+.recomendacion {
+  width: 400px;
+  flex-wrap: wrap;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  /**/
+  .pantalla-curva{
+    width: 100%;
+    max-width: 200px;
+    margin: auto;
+    padding: 0 20px;
+}
+.pantalla-curva svg{
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+}
+
+  #mapa-asientos {
+    zoom: .35;
+    transform-origin: top center;
+}
+
+.asiento, .espacio{
+    width: 16px;
+    height: 16px;
+}
+.fila{
+    gap: 3px;
+}
+.letra {
+    width: 14px;
+    font-size: 12px;
+}
+  .contenedor-info{
+    flex-direction:column;
+    text-align:start;
+  }
+
+}

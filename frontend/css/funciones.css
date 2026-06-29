@@ -351,17 +351,28 @@ body {
 .contenedor-lugar-horario {
   line-height: 2;
 }
+
+.lista-horarios{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
 .asiento-hora{
-  width: 80px;
   display: flex;
   align-items: center;
-  padding: 10px 15px;
-  margin: 10px 0;
+  padding: 10px 18px;
   border-radius: 8px;
-  background: rgba(0, 0, 0, 0.5);
+  gap: 5px;
+  background: #2a2623;
+  cursor: pointer;
+  transition: 1s;
 }
 .asiento-hora:hover{
   background-color: #ff9000;
+}
+.asiento-hora.activo {
+  background: #ff9000;
+  color: #26221f;
 }
 
 /************************************************************************/
@@ -622,8 +633,46 @@ flex: 1;
   flex-wrap: wrap;
 }
 
+/**********************************************************************/
+.contenedor-flotante {
+  background-color: rgb(38, 34, 31, .95);
+  height: 90px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transform: translateY(100%);
+  transition: .35s;
+  position: fixed;
+  z-index: 4;
+}
+.contenedor-flotante.visible{
+  transform: translateY(0);
+}
+.informacion-compra{
+  color: white;
+}
+.informacion-compra span{
+  color: #cfcfcf;
+  font-size: 14px;
+}
+.informacion-compra h3{
+  margin-top: 5px;
+}
+.boton-flotante {
+  padding: 15px 35px;
+  background: #ff9000;
+  color: #eaeaea;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  font-size: 20px;
+  cursor: pointer;
+}
 
-/* RESPONSIVE */
 /**********************************************************************/
 @media (max-width: 768px) {
 

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/asientos.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="contador-compra">
+        <p>Entradas · <span>07:00 minutos descuento</span></p>
+      </div>
+    </header>
+
+    <hr class="linea">
+<!--****************************************************************************************-->
+<!--****************************************************************************************-->    
+    <main>
+      <section class="seleccion-asientos">
+        <h2>SELECCIONA TUS ASIENTOS</h2>
+
+        <div class="pantalla">
+          <div class="pantalla-curva">
+            <svg width="319" height="27" viewBox="0 0 319 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.29742 15C6.70078 15 6.13934 14.7247 5.77599 14.2539L3.7008 11.5651C2.76313 10.3502 3.46001 8.58431 4.98957 8.39741C18.8926 6.69849 74.6484 0.606465 157.397 0.869684C202.894 1.01441 254.962 3.658 313.347 8.68218C314.952 8.8203 315.732 10.705 314.697 11.9469L312.736 14.2986C312.365 14.7428 311.817 15 311.241 15L7.29742 15Z" fill="#222222"></path>
+                <path d="M4.08767 12.3643C3.05435 12.4761 2.84608 13.8907 3.80678 14.2788L28.9715 24.4462C29.1387 24.5138 29.3133 24.5359 29.4923 24.5092C34.7903 23.7181 119.512 11.6812 289.929 24.1612C290.078 24.1722 290.232 24.1497 290.372 24.0949L314.674 14.5699C315.646 14.189 315.478 12.7841 314.443 12.6761C289.274 10.0482 148.249 -3.23927 4.08767 12.3643Z" fill="url(#paint0_linear_1_3)"></path>
+                <defs><linearGradient id="paint0_linear_1_3" x1="159.279" y1="4.23901" x2="159.249" y2="29" gradientUnits="userSpaceOnUse"><stop stop-color="#555555"></stop>
+                    <stop offset="1" stop-color="#181818"></stop></linearGradient></defs></svg>
+          </div>
+            <p>PANTALLA</p>
+        </div>
+
+        <div class="contenedor-sala">
+            <div id="mapa-asientos"></div>
+        </div>
+
+        <div class="contenedor-secciones">
+        <div class="leyenda">
+          <div>
+            <span class="asiento disponible">
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path fill="rgb(251, 251, 251)" d="M160 96L480 96C515.3 96 544 124.7 544 160L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 160C96 124.7 124.7 96 160 96z"/>
+            </svg>
+            Disponible
+          </div>
+
+          <div>
+            <span class="asiento ocupado"></span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path fill="#666666" d="M160 96L480 96C515.3 96 544 124.7 544 160L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 160C96 124.7 124.7 96 160 96z"/>
+            </svg>
+            Ocupado
+          </div>
+
+          <div>
+            <span class="asiento seleccionado"></span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path fill="#ff4343" d="M160 96L480 96C515.3 96 544 124.7 544 160L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 160C96 124.7 124.7 96 160 96z"/>
+            </svg>
+            Seleccionado
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="contenedor-info">
+          <div class="info-imagen">
+            <img
+          class="imagen-pelicula"
+          src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
+          alt="Portada de la película Bleach"/>
+          </div>
+          <div class="info-pelicula">
+            <h3>BLEACH: THOUSAND-YEAR BLOOD WAR - THE CALAMITY</h3>
+            <p>Cinehub+ · <span class="sala">Sala 10</span></p>
+            <span>Mar, 30/06 · 18:30</span>
+            <span class="formato">2D subtitulada</span>
+            <span>Asiento: <span class="asiento-seleccionado">D23</span></span>
+          </div>
+        </div>
+      </section>
+
+      <article class="informacion">
+        <div class="recomendacion">
+        <p>Niños desde 2 años pagan entrada completa</p>
+        <h2>¡Excelente elección! ya falta menos para tu próxima visita</h2>
+      </div>
+      </article>
+    </main>
+
+
+    <script src="js/funcion-asientos.js"></script>
+  </body>
+</html>
