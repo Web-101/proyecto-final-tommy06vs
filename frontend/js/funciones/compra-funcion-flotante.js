@@ -8,7 +8,7 @@ const botonComprar = document.querySelector(".boton-flotante");
 
 let horarioSeleccionado = null;
 
-
+const botonContinuar = document.querySelector(".btnContinuar");
 
 horarios.forEach(horario => {
 
@@ -65,3 +65,4 @@ botonComprar.addEventListener("click",()=>{
     window.location.href = `asientos.html?hora=${hora}`;
 
 });
+

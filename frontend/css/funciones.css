@@ -134,7 +134,7 @@ body {
   overflow: hidden;
 }
 
-.detalle-desktop {
+#detalle-container {
   /*display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: start;
@@ -676,7 +676,7 @@ flex: 1;
 /**********************************************************************/
 @media (max-width: 768px) {
 
-  .detalle-desktop {
+  #detalle-container {
     display: block;
   }
   .columna-info {

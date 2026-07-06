@@ -1,0 +1,342 @@
+body {
+  background: #12100d;
+  color: white;
+  font-family: "Work Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+h1, h2, h3, h4{
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+/******************************************************************/
+/******************************************************************/
+.header-fijo{
+    position: sticky;
+    top: 0;
+    background-color: #12100d;
+    z-index: 10;
+}
+.contador-compra {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.linea {
+  height: 1px;
+  border: none;
+  background-color: #3e3e3e;
+  margin: 0;
+  
+}
+/******************************************************************/
+/******************************************************************/
+#app{
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px solid red;
+    box-sizing: border-box;
+}
+.contenedor-flex-principal {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/*.contenedor-compra{
+    width: 1152px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 24px;
+    box-sizing: inherit;
+    -webkit-box-pack: justify;
+}*/
+.bloque-formulario{
+    flex: 1;
+    padding: 40px;
+    margin-right: 390px;
+}
+.contenedor-formulario h1{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.contenedor-formulario h2{
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.botones-pago{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.boton-pago{
+    width: 180px;
+    height: 60px;
+    background: #1a1816;
+    border: 1px solid #3e3e3e;
+    color: #ffffff;
+    border-radius: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.boton-pago svg {
+    width: 20px;
+    height: 20px;
+}
+.boton-pago.activo{
+    background-color: #000000;
+    border: 2px solid white;
+}
+
+.datos-personales, .informacion-pago, .datos-factura{
+    margin-bottom: 20px;
+  }
+.terminosCondiciones, .informacionCompra{
+    margin-bottom: 40px;
+}
+
+#forma {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.fila-inputs {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+}
+#forma input{
+    width: 100%;
+    background: #211e1b;
+    border: 1px solid #3e3e3e;
+    height: 55px;
+    border-radius: 8px;
+    padding: 0 15px;
+    color: white;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+.fila-inputs input{
+    flex: 1;
+}
+#documentoId, #correo {
+    width: 100%;
+}
+
+/***************************************************/
+.bloque-resumen-fixed{
+    position: fixed;
+    right: 100px;
+    top: 81px;
+    bottom: 0;
+
+  width: 310px;
+
+  border-left: 1px solid rgb(103, 101, 99);
+  
+  /* Flexbox interno para empujar el botón al fondo */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  z-index: 5;
+}
+
+/*.resumen {
+    background: #ffffff;
+    color: #000000;
+    height: 100%;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+}*/
+.contenido-scroll-resumen{
+    padding: 30px 10px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.resumen h2{
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 25px;
+}
+.resumen h3{
+    font-size: 13px;
+    color: #777777;
+    margin-bottom: 10px;
+}
+.bloque {
+    margin: 20px 0;
+}
+
+.pelicula{
+    display: flex;
+    gap:15px;
+}
+.pelicula img {
+    width: 70px;
+    height: auto;
+    border-radius: 6px;
+}
+.titulo-pelicula{
+    font-weight: bold;
+    margin: 0 0 5px 0;
+}
+.detalle-texto {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 5px 0;
+}
+.sub-detalle {
+  display: block;
+  color: #666666;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+#lista-asientos{
+    display: flex;
+    flex-wrap: wrap;
+    gap:8px;
+}
+.chip {
+    background: #ff9000;
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.info-boton {
+    width: 100%;
+    height: 80px;
+    margin-top: auto;
+    margin-left: -25px;
+  }
+
+  #btnContinuar {
+    width: 100%;
+    height: 100%;
+    border: none;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    background: #000000;
+    box-sizing: border-box;
+}
+
+  .btn-precio-bloque {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .monto-total{
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .divisor-boton {
+    height: 30px;
+    border: none;
+    border-left: 1px solid #333333;
+    margin: 0;
+  }
+
+  .btn-texto-bloque {
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+
+  #btnContinuar.activo {
+    cursor: pointer;
+  }
+
+.linea-resumen {
+width: 250px;
+  height: 1px;
+  border: none;
+  background-color: #3e3e3e;
+  margin: 0;
+}
+/*********************************************************************/
+/*********************************************************************/
+@media (max-width:768px){
+
+    #app{
+    padding: 10px 0;
+        border: 2px solid green;
+    }
+
+    .contenedor-flex-principal {
+        flex-direction: column;
+        border: 2px solid red;
+    }
+  
+  .bloque-formulario {
+    width: 100%;
+    margin-right: 0; /* Eliminamos el espacio lateral */
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  .bloque-formulario h2{
+    font-size: 18px;
+    letter-spacing: 0px;
+  }
+  
+
+  .fila-inputs{
+    width: 100%;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .fila-inputs input{
+    flex: none;
+    width: 100%;
+  }
+  #forma input{
+    height: 55px !important; 
+    flex-shrink: 0;
+  }
+
+  .bloque-resumen-fixed {
+    position: static; /* Pierde lo fijo en pantallas pequeñas */
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    border-left: none;
+    border: 1px solid #3e3e3e;
+    height: auto;
+  }
+  .contenido-scroll-resumen{
+    padding: 20px;
+  }
+  .botones-pago{
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .boton-pago {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+    
+}

@@ -1,3 +1,5 @@
+import { seleccionarAsiento } from "./seleccion-asientos.js";
+
 const sala1 = [
     // A
     [null, null, "A3", "A4", "C", "R", null, "R", "C", "A10", "A11"],
@@ -162,62 +164,45 @@ const sala = [
 ];
 
 
-
 const mapa = document.getElementById("mapa-asientos");
+crearSala();
 
-sala.forEach((fila, indiceFila) => {
+function crearSala() {
+    sala.forEach((fila, indiceFila) => {
+        const filaHTML = document.createElement("div");
+        filaHTML.classList.add("fila");
 
-    const filaHTML = document.createElement("div");
-    filaHTML.classList.add("fila");
+        const letra = document.createElement("span");
+        letra.classList.add("letra");
+        letra.textContent = String.fromCharCode(65 + indiceFila);
+        filaHTML.appendChild(letra);
 
-    // Letra de la fila
-    const letra = document.createElement("span");
-    letra.classList.add("letra");
-    letra.textContent = String.fromCharCode(65 + indiceFila);
+        fila.forEach(valor => {
+            if (valor === null) {
+                const espacio = document.createElement("div");
+                espacio.classList.add("espacio");
+                filaHTML.appendChild(espacio);
+                return;
+            }
 
-    filaHTML.appendChild(letra);
+            const asiento = document.createElement("div");
+            asiento.classList.add("asiento");
 
-    fila.forEach(valor => {
-
-        // Espacio vacío
-        if (valor === null) {
-
-            const espacio = document.createElement("div");
-            espacio.classList.add("espacio");
-            filaHTML.appendChild(espacio);
-            return;
-        }
-
-        const asiento = document.createElement("div");
-
-        asiento.classList.add("asiento");
-
-        if (valor === "X") {
-
-            asiento.classList.add("ocupado");
-
-        } else if (valor === "R") {
-
-            asiento.classList.add("silla");
-
-        } else if (valor === "C") {
-
-            asiento.classList.add("acompanante");
-
-        } else {
-
-            asiento.classList.add("disponible");
-            asiento.dataset.codigo = valor;
-
-        }
-
-        filaHTML.appendChild(asiento);
-
+            if (valor === "X") {
+                asiento.classList.add("ocupado");
+            } else if (valor === "R") {
+                asiento.classList.add("silla");
+            } else if (valor === "C") {
+                asiento.classList.add("acompanante");
+            } else {
+                asiento.classList.add("disponible");
+                asiento.dataset.codigo = valor;
+                asiento.addEventListener("click", seleccionarAsiento);
+            }
+            filaHTML.appendChild(asiento);
+        });
+        mapa.appendChild(filaHTML);
     });
-
-    mapa.appendChild(filaHTML);
-
-});
-
+}
 
 

@@ -132,7 +132,12 @@
             los Mil Años entre los Shinigami y los Quincy...
           </p>
 
-          <a href="#" class="btn-trailer">
+          <a class="btn-trailer" onclick="
+                window.open(
+                  'https://www.youtube.com/watch?v=BATSbdsVUBM&t=3s',
+                  '_blank',
+                )
+              ">
             <svg
               xmlns="http://w3.org"
               width="20"
@@ -300,11 +305,11 @@
           <button>Ver todos</button>
         </div>
 
-        <div class="grid-pelicula">
+        <div class="grid-pelicula" id="cartelera-grid">
           <article class="carta-pelicula">
             <div
               class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'">
+              onclick="window.location.href = 'funciones.html?id=${pelicula.id}'">
               <img
                 src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
                 alt=""
@@ -325,131 +330,6 @@
             </div>
           </article>
 
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
         </div>
       </section>
 
@@ -574,8 +454,8 @@
           <!--<button>Ver todos</button>-->
         </div>
 
-        <div class="grid-pelicula">
-          <article class="carta-pelicula">
+        <div class="grid-pelicula" id="proximamente-grid">
+          <article class="carta-pelicula" >
             <div class="carta-imagen">
               <img
                 src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
@@ -586,84 +466,13 @@
             <div class="carta-contenido">
               <div class="titulo-clasificacion">
                 <h3>Bleach</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
+                <span class="clasificacion">
+                  ATP<span class="clasificacion-oculto">
+                    Apto todo publico</span></span>
               </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-              <!--formato disponible-->
             </div>
           </article>
 
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion">ATP<span class="clasificacion-oculto">Apto todo publico</span></span>
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion">ATP<span class="clasificacion-oculto">Apto todo publico</span></span>
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion">ATP<span class="clasificacion-oculto">Apto todo publico</span></span>
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-
-          <article class="carta-pelicula">
-            <div class="carta-imagen">
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach</h3>
-                <span class="clasificacion">ATP<span class="clasificacion-oculto">Apto todo publico</span></span>
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
         </div>
       </section>
 
@@ -901,5 +710,8 @@
     </div>
     <!--***************************************************************************************************************************-->
     <!--***************************************************************************************************************************-->
+  
+  <script type="module" src="js/pelicula/data.js"></script>
+  <script type="module" src="js/pelicula/cartelera-lista.js"></script>
   </body>
 </html>

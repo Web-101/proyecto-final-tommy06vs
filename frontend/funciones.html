@@ -101,7 +101,7 @@
     <!--***************************************************************************************************************************-->
     <!--***************************************************************************************************************************-->
     <main id="app">
-      <section class="detalle-desktop">
+      <section id="detalle-container">
         <div class="columna-info">
           <h1 class="detalle-titulo">Bleach Thousand-Year Blood War</h1>
           <div class="contenedor-imagen-poster">
@@ -182,13 +182,14 @@
               </div>
             </div>
           </div>
-          <details class="sinopsis-mobile">
+
+        <!-- <details class="sinopsis-mobile">
             <summary>Sinopsis</summary>
 
             <div class="contenido-sinopsis">
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <p>MOBIL: Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
             </div>
-          </details>
+          </details> -->
         </div>
 
         <div class="columna-horarios">
@@ -212,6 +213,7 @@
                 <p>04/JUL</p>
               </div>
             </div>
+
             <div class="disponibilidades-asientos">
               <h2>Disponibilidad de Asientos</h2>
               <div class="lista-asientos">
@@ -321,6 +323,7 @@
                 </div>
               </div>
             </div>
+
             <div class="contenedor-lugar-horario">
               <h3>Cine Principal</h3>
               <h2>Horarios en <span style="color: #ff9000">Cinehub+</span></h2>
@@ -328,7 +331,7 @@
               <div class="formato-asiento-horario">
                 <p>2D - Subtitulada</p>
                 <section class="lista-horarios" >
-                  <div class="asiento-hora" onclick="">
+                  <div class="asiento-hora" data-hora="18:45">
                     <svg
                       class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium mui-13pnvmn"
                       focusable="false"
@@ -409,17 +412,18 @@
                 </section>
               </div>
             </div>
+
           </div>
 
 
-          <details class="horarios-mobile">
+        <!--  <details class="horarios-mobile">
             <summary>Horarios</summary>
             <ul>
-              <li>18:00</li>
-              <li>20:30</li>
-              <li>22:00</li>
+              <li>18:00 mob</li>
+              <li>20:30 mob</li>
+              <li>22:00 mob</li>
             </ul>
-          </details>
+          </details>-->
 
         </div>
       </section>
@@ -431,7 +435,7 @@
           <h2>Cartelera</h2>
         </div>
 
-        <div class="grid-pelicula">
+        <div class="grid-pelicula" id="cartelera-grid">
           <article class="carta-pelicula">
             <div
               class="carta-imagen"
@@ -449,144 +453,6 @@
                 <span class="clasificacion"
                   >ATP<span class="clasificacion-oculto"
                     >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-          <article class="carta-pelicula">
-            <div
-              class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'"
-            >
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach 2</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-          <article class="carta-pelicula">
-            <div
-              class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'"
-            >
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach 2</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-          <article class="carta-pelicula">
-            <div
-              class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'"
-            >
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach 2</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-          <article class="carta-pelicula">
-            <div
-              class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'"
-            >
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach 2</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-          <article class="carta-pelicula">
-            <div
-              class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'"
-            >
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach 2</h3>
-                <span class="clasificacion"
-                  >ATP<span class="clasificacion-oculto"
-                    >Apto todo publico</span
-                  ></span
-                >
-              </div>
-              <p class="formatos">2D · 3D · DBOX · XD</p>
-            </div>
-          </article>
-          <article class="carta-pelicula">
-            <div
-              class="carta-imagen"
-              onclick="window.location.href = 'funciones.html'"
-            >
-              <img
-                src="https://comprar2.cinecenter.com.bo/billboard/app/poster/generic/1094.jpg"
-                alt=""
-              />
-              <span class="pelicula-duracion">1h 42m</span>
-            </div>
-            <div class="carta-contenido">
-              <div class="titulo-clasificacion">
-                <h3>Bleach 2</h3>
-                <span class="clasificacion"
-                  >18+<span class="clasificacion-oculto"
-                    >Apto todo mayor a 18</span
                   ></span
                 >
               </div>
@@ -799,6 +665,9 @@
       </button>
     </div>
 
-    <script src="js/compra-flotante.js"></script>
+    <script type="module" src="js/pelicula/data.js"></script>
+    <script type="module" src="js/pelicula/detalle.js"></script>
+    <script type="module" src="js/pelicula/cartelera-lista.js"></script>
+    <script src="js/funciones/compra-funcion-flotante.js"></script>
   </body>
 </html>
