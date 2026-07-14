@@ -1,0 +1,10 @@
+[
+  {
+    "funcion_id": 1,
+    "asientos_ocupados": ["A3", "B4", "C5"]
+  },
+  {
+    "funcion_id": 2,
+    "asientos_ocupados": ["A10", "B8"]
+  }
+]

@@ -1,0 +1,973 @@
+[
+    {
+        "id": 1,
+        "titulo": "Dragon Ball Z: La Batalla de los Dioses",
+        "descripcion": "Los luchadores Z deben enfrentarse a Beerus, el Dios de la Destrucción, pero sólo un Dios puede luchar contra otro Dios, y ninguno de ellos lo es.",
+        "clasificacion": "ATP",
+        "duracion": "1h 45m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Fantasía"
+        ],
+        "fecha_estreno": "2026-07-14",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/3/31/DBZ_Pel%C3%ADcula_14_p%C3%B3ster.png/revision/latest?cb=20180805032328&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=JFh0qM-m4iQ",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "Carlos Segundo"
+        ],
+        "director": [
+            "Masahiro Hosoda"
+        ],
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: La Batalla de los Dioses, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 101,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 102,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 45
+                    },
+                    {
+                        "id": 103,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 45
+                    },
+                    {
+                        "id": 104,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "titulo": "Dragon Ball Z: La Resurrección de 'F'",
+        "descripcion": "Un día pacífico en la Tierra, dos restos del ejército de Freezer llamados Sorube y Tagoma llegan en busca de las Dragon Balls con el objetivo de revivir a Freezer. Lo logran, y Freezer posteriormente busca vengarse del Saiya-jin.",
+        "clasificacion": "ATP",
+        "duracion": "1h 33m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Ciencia Ficción"
+        ],
+        "fecha_estreno": "30 Julio, 2026",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/2/2c/DBZ_Pel%C3%ADcula_15_p%C3%B3ster.png/revision/latest?cb=20180805032328&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=cD8Vv5bdmbI",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "Gerardo Reyero"
+        ],
+        "director": "Tadayoshi Yamamuro",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: La Resurrección de 'F', por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 201,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 202,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 203,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 204,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 210,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 211,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 220,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "titulo": "Dragon Ball Z: El Poder Invencible (Broly)",
+        "descripcion": "Goku y el resto de los guerreros del Dragón buscan al legendario super Saiyajin llamado Broly, un guerrero destructivo y todopoderoso.",
+        "clasificacion": "ATP",
+        "duracion": "1h 12m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Artes Marciales"
+        ],
+        "fecha_estreno": "2026-07-15",
+        "imagen": "https://static.wikia.nocookie.net/doblaje/images/4/41/DBZ_Pel%C3%ADcula_8.jpg/revision/latest?cb=20251213124026&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=mDlTYHVoUGA",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "Ricardo Brust"
+        ],
+        "director": "Shigeyasu Yamauchi",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: El Poder Invencible (Broly), por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 301,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "3D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 302,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 303,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 304,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 310,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 311,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 320,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "titulo": "Dragon Ball Z: La Fusión de Goku y Vegeta",
+        "descripcion": "Un monstruo malvado nace en el Otro Mundo y solo la fusión de Gokú y Vegeta, dando origen a Gogeta, podrá detenerlo. Una batalla épica por el destino del más alla.",
+        "clasificacion": "ATP",
+        "duracion": "1h 50m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Fantasía"
+        ],
+        "fecha_estreno": "2026-07-18",
+        "imagen": "https://m.media-amazon.com/images/M/MV5BNjIyNGY0OWYtY2JlNS00ODVjLWJiODEtYWNlNWZjNDMzZjUzXkEyXkFqcGc@._V1_FMjpg_UY1829_.jpg",
+        "link_trailer": "https://www.youtube.com/watch?v=rE95a4iC1dk&t=94s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "José Luis Orozco"
+        ],
+        "director": "Shigeyasu Yamauchi",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: La Fusión de Goku y Vegeta, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 401,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 402,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 403,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 404,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 410,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 411,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 420,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "titulo": "Dragon Ball Z: La batalla más grande del mundo está por comenzar",
+        "descripcion": "Un grupo de desertores del ejército de Freezer, liderados por el cruel Saiyajin Turles, planta el Árbol del Poder en la Tierra, el cual amenaza con absorber toda la energía vital del planeta.",
+        "clasificacion": "ATP",
+        "duracion": "1h 1m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Fantasía"
+        ],
+        "fecha_estreno": "2026-07-20",
+        "imagen": "https://m.media-amazon.com/images/M/MV5BMTJiMGJlNDQtZDkwZS00MDNiLWIyMDUtYWYyMzI1MmQ0ODFhXkEyXkFqcGc@._V1_FMjpg_UY2000_.jpg",
+        "link_trailer": "https://www.youtube.com/watch?v=6nkQu1l5Grs&t=51s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "Carlos Segundo"
+        ],
+        "director": "Daisuke Nishio",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: La batalla más grande del mundo está por comenzar, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 501,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 502,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 503,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 504,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 510,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 511,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 520,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "titulo": "Dragon Ball Z: Los rivales más poderosos",
+        "descripcion": "Cooler, el despiadado hermano mayor de Freezer, llega a la Tierra buscando venganza contra Goku por haber destruido a su hermano y manchado el honor de su familia.",
+        "clasificacion": "ATP",
+        "duracion": "47m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Ciencia Ficción"
+        ],
+        "fecha_estreno": "2026-07-22",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/7/7a/DBZ_Pel%C3%ADcula_5_p%C3%B3ster.png/revision/latest?cb=20180805032322&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=nqT9HQma79A&t=21s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "Ricardo Hill",
+            "Carlos Segundo"
+        ],
+        "director": "Mitsuo Hashimoto",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: Los rivales más poderosos, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 601,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 602,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 603,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 604,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 610,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 611,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 620,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "titulo": "Dragon Ball Z: La galaxia corre peligro",
+        "descripcion": "Tras la explosión del planeta de Kaio-sama, el despiadado mercenario espacial Bojack es liberado de su sello. Gohan y los Guerreros Z deberán detenerlo en medio de un torneo de artes marciales intergaláctico.",
+        "clasificacion": "ATP",
+        "duracion": "50m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Artes Marciales"
+        ],
+        "fecha_estreno": "2026-07-24",
+        "imagen": "https://m.media-amazon.com/images/M/MV5BMTY5OTM1OGMtYzEyMC00YzkxLWFiMjAtM2IxODM5YWNhNjg3XkEyXkFqcGc@._V1_FMjpg_UY2000_.jpg",
+        "link_trailer": "https://www.youtube.com/watch?v=DJZ3vjBqYFU&t=5s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Laura Torres",
+            "René García",
+            "César Soto"
+        ],
+        "director": "Yoshihiro Ueda",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: La galaxia corre peligro, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 701,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 702,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 703,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 704,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 710,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 711,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 720,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "titulo": "Dragon Ball Z: Los dos guerreros del Futuro: Gohan y Trunks",
+        "descripcion": "En un futuro alternativo y apocalíptico, Goku ha muerto por una enfermedad y los Androides 17 y 18 han devastado el mundo. Gohan, el último guerrero en pie, entrena al joven Trunks para liderar la resistencia.",
+        "clasificacion": "ATP",
+        "duracion": "48m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Drama"
+        ],
+        "fecha_estreno": "2026-07-26",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/1/10/Daiz6-pag170.jpg/revision/latest?cb=20111002053304&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=43HmSc1Z-sM&t=2s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Luis Alfonso Mendoza",
+            "Sergio Bonilla",
+            "Laura Torres"
+        ],
+        "director": "Yoshihiro Ueda",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: Los dos guerreros del Futuro: Gohan y Trunks, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 801,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 802,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 803,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 804,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 810,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 811,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 820,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "titulo": "Dragon Ball Z Gaiden: El plan para erradicar a los saiyanos",
+        "descripcion": "El Dr. Raichi, el último sobreviviente de la raza Tsufru, crea máquinas generadoras de gas Destron para aniquilar a los Saiyajins de la Tierra y vengar la destrucción de su planeta natal.",
+        "clasificacion": "ATP",
+        "duracion": "1h",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Ciencia Ficción"
+        ],
+        "fecha_estreno": "2026-07-28",
+        "imagen": "https://m.media-amazon.com/images/M/MV5BYzY4YzAxNTEtYzVjYy00ZjJlLWIxMTctZGU2OGJmZDJlMGIxXkEyXkFqcGc@._V1_FMjpg_UX620_.jpg",
+        "link_trailer": "https://www.youtube.com/watch?v=IwUgoFpI190",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "Carlos Segundo"
+        ],
+        "director": "Shigeyasu Yamauchi",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z Gaiden: El plan para erradicar a los saiyanos, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "cartelera",
+        "funciones": [
+            {
+                "dia": "2026-07-13",
+                "horarios": [
+                    {
+                        "id": 901,
+                        "hora": "07:10",
+                        "sala_id": 1,
+                        "formato": "2D Subtitulada",
+                        "precio": 45
+                    },
+                    {
+                        "id": 902,
+                        "hora": "09:20",
+                        "sala_id": 2,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 903,
+                        "hora": "11:40",
+                        "sala_id": 3,
+                        "formato": "2D Español",
+                        "precio": 50
+                    },
+                    {
+                        "id": 904,
+                        "hora": "13:20",
+                        "sala_id": 4,
+                        "formato": "2D Español",
+                        "precio": 50
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-14",
+                "horarios": [
+                    {
+                        "id": 910,
+                        "hora": "01:45",
+                        "sala_id": 5,
+                        "formato": "2D",
+                        "precio": 45
+                    },
+                    {
+                        "id": 911,
+                        "hora": "03:20",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            },
+            {
+                "dia": "2026-07-15",
+                "horarios": [
+                    {
+                        "id": 920,
+                        "hora": "19:10",
+                        "sala_id": 1,
+                        "formato": "2D",
+                        "precio": 45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "titulo": "Dragon Ball Super: Superhéroe",
+        "descripcion": "Son Goku destruyó en su momento a la Patrulla Roja. Ahora, ciertos individuos han decidido continuar con su legado y han creado a los androides definitivos: Gamma 1 y Gamma 2.",
+        "clasificacion": "ATP",
+        "duracion": "1h 45m",
+        "genero": [
+            "Animación",
+            "Acción"
+        ],
+        "fecha_estreno": "2026-08-02",
+        "imagen": "https://m.media-amazon.com/images/M/MV5BNzA2NmEwZGQtNWI1Ni00MTEyLTlkZDUtZDc5ZTJiOGYyNDQ5XkEyXkFqcGc@._V1_FMjpg_UX700_.jpg",
+        "link_trailer": "https://www.youtube.com/watch?v=01VwJeW3_oc",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Masako Nozawa",
+            "Ryo Horikawa"
+        ],
+        "director": [
+            "Tadayoshi Yamamuro"
+        ],
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Super: Superhéroe, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "proximamente",
+        "funciones": []
+    },
+    {
+        "id": 11,
+        "titulo": "Dragon Ball: La Leyenda de Shen Long",
+        "descripcion": "En un reino devastado por una maldición, Pansy y un equipo de aventureros liderados por Goku, Bulma y Yamcha buscan las esferas del dragón mientras enfrentan al ejército del rey Gurume y sus aliados.",
+        "clasificacion": "ATP",
+        "duracion": "1h 45m",
+        "genero": [
+            "Animación",
+            "Acción"
+        ],
+        "fecha_estreno": "2026-07-20",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/7/76/DB_Pel%C3%ADcula_1_p%C3%B3ster.png/revision/latest?cb=20180805032317&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=0PNzQ_D8fjY&t=16s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Masako Nozawa",
+            "Ryo Horikawa"
+        ],
+        "director": [
+            "Tadayoshi Yamamuro"
+        ],
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball: La Leyenda de Shen Long, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "proximamente",
+        "funciones": []
+    },
+    {
+        "id": 12,
+        "titulo": "Dragon Ball: La Princesa Durmiente del Castillo Embrujado",
+        "descripcion": "Goku y Krillin van a una misión al oeste para recuperar a una misteriosa «princesa». Bulma y sus amigos se les unen y terminan atrapados en el peligro de un castillo maldito.",
+        "clasificacion": "ATP",
+        "duracion": "1h 45m",
+        "genero": [
+            "Animación",
+            "Acción"
+        ],
+        "fecha_estreno": "2026-07-18",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/1/14/DB_Pel%C3%ADcula_2_p%C3%B3ster.png/revision/latest?cb=20180805032318&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=nE8WLaCQKCU&t=15s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Masako Nozawa",
+            "Ryo Horikawa"
+        ],
+        "director": [
+            "Tadayoshi Yamamuro"
+        ],
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball: La Princesa Durmiente del Castillo Embrujado, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "proximamente",
+        "funciones": []
+    },
+    {
+        "id": 13,
+        "titulo": "Dragon Ball Z: Episodio de Bardock",
+        "descripcion": "Bardock, un guerrero Saiyajin de bajo rango, recibe el poder de ver el futuro. Al ver tanto el destino de su raza como el de su hijo recién nacido, Gokú, y también de impedir que Freezer destruya el planeta Vegeta y a la raza Saiyajin.",
+        "clasificacion": "ATP",
+        "duracion": "1h 45m",
+        "genero": [
+            "Animación",
+            "Acción"
+        ],
+        "fecha_estreno": "2026-07-18",
+        "imagen": "https://static.wikia.nocookie.net/dragonball/images/a/a0/Episodio_de_Bardock_manga_portada.png/revision/latest?cb=20200718174854&path-prefix=es",
+        "link_trailer": "https://www.youtube.com/watch?v=A2gpattMh34&t=24s",
+        "distribuidor": "Toei Animation",
+        "actores": [
+            "Masako Nozawa",
+            "Ryo Horikawa"
+        ],
+        "director": [
+            "Tadayoshi Yamamuro"
+        ],
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Z: Episodio de Bardock, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "proximamente",
+        "funciones": []
+    },
+    {
+        "id": 14,
+        "titulo": "Dragon Ball Super: Broly",
+        "descripcion": "La Tierra disfruta de paz tras el Torneo de la Fuerza. Sin embargo, Goku y Vegeta se enfrentan a un nuevo y misterioso peligro cuando el letal Broly, un peligroso Saiyajin sobreviviente, aparece ante ellos buscando venganza.",
+        "clasificacion": "ATP",
+        "duracion": "1h 40m",
+        "genero": [
+            "Animación",
+            "Acción",
+            "Ciencia Ficción"
+        ],
+        "fecha_estreno": "2026-08-02",
+        "imagen": "https://m.media-amazon.com/images/M/MV5BMTA5MTc1M2EtZWQ2Ni00ZmU2LTg3MzQtOTliMjE4OGM0ZWFiXkEyXkFqcGc@._V1_FMjpg_UY2216_.jpg",
+        "link_trailer": "https://www.youtube.com/watch?v=dl3w10VVQj8",
+        "distribuidor": "20th Century Studios / Toei Animation",
+        "actores": [
+            "Mario Castañeda",
+            "René García",
+            "Ricardo Brust",
+            "Gerardo Reyero"
+        ],
+        "director": "Tatsuya Nagamine",
+        "cine": "CineHub+",
+        "ubicacion": "4to anillo esq. Av. San Martin, Ventura mall 2do piso.",
+        "restricciones": "Dragon Ball Super: Broly, por instrucción de la distribuidora, cuenta con restricción de promociones y/o descuentos entre el 25 de julio y 01 de agosto, ambas fechas incluidas.",
+        "estado": "proximamente",
+        "funciones": [
+            {
+                "dia": "2026-07-22",
+                "horarios": [
+                    {
+                        "hora": "16:30",
+                        "formatos": [
+                            {
+                                "tipo": "2D",
+                                "precio": 40,
+                                "idioma": "Español Latino"
+                            }
+                        ]
+                    },
+                    {
+                        "hora": "19:00",
+                        "formatos": [
+                            {
+                                "tipo": "2D",
+                                "precio": 40,
+                                "idioma": "Español Latino"
+                            }
+                        ]
+                    },
+                    {
+                        "hora": "21:30",
+                        "formatos": [
+                            {
+                                "tipo": "2D",
+                                "precio": 45,
+                                "idioma": "Japonés Subtitulado"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

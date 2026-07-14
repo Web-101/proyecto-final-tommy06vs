@@ -1,7 +1,7 @@
         * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;/*ayuda para el tamaño en movil*/
+  box-sizing: border-box;
 }
 body {
   background-color: #12100d;
@@ -44,11 +44,15 @@ body {
     color 0.3s ease,
     transform 0.2s ease;
 }
-/* Efecto opcional si quieres que brille o cambie al pasar el mouse */
+
 .perfil:hover,
 .menu-icon:hover {
   color: #ffffff;
   transform: scale(1.05);
+  background: rgba(255, 144, 0, 0.1);
+}
+.perfil svg {
+  stroke: currentColor;
 }
 .menu-icon:focus-visible,
 .perfil:focus-visible {
@@ -160,7 +164,6 @@ body {
     transparent 100%
   );
   z-index: 1;
-  /*pointer-events: none;  Permite hacer click a través de la capa */
 }
 
 .imagen-pelicula {
@@ -170,7 +173,7 @@ body {
   top: 0;
   left: 0;
   object-fit: cover;
-  object-position: center 20%; /* Centra la acción principal del póster */
+  object-position: center 20%;
   z-index: 0;
 }
 .contenedor-sinopsis {
@@ -217,8 +220,7 @@ body {
   border-radius: 6px;
   text-transform: uppercase;
   cursor: pointer;
-  width: fit-content; /* Asegura que el botón no se estire horizontalmente */
-  /*transition: background-color 0.2s ease, transform 0.2s ease;*/
+  width: fit-content;
 }
 .btn-trailer:hover,
 .badge:hover {
@@ -280,12 +282,9 @@ body {
 /*******************************************************************/
 .grid-pelicula {
   display: grid;
-  /*grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));*/
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
-
-/* TARJETA */
 
 .carta-pelicula {
 background: rgba(38, 34, 31, .6);
@@ -294,8 +293,6 @@ overflow: hidden;
 display: flex;
 flex-direction: column;
 }
-
-/* IMAGEN */
 
 .carta-imagen {
 position: relative;
@@ -309,8 +306,6 @@ height: 100%;
 object-fit: cover;
 display: block;
 }
-
-/* DURACIÓN */
 
 .pelicula-duracion {
 position: absolute;
@@ -350,7 +345,7 @@ flex: 1;
   border-radius: 999px;
   font-size: 12px;
   font-weight: 500;
-  flex-shrink: 0;/*controlar el que nose encoja y se aplaste*/
+  flex-shrink: 0;
   position: relative;
   
 }
@@ -395,7 +390,7 @@ flex: 1;
 }
 
 .carta-promociones{
-  flex: 0 0 300px; /* ancho fijo */
+  flex: 0 0 300px; 
   border-radius: 12px;
   overflow: hidden;
 }
@@ -447,7 +442,7 @@ flex: 1;
   cursor: pointer;
 }
 
-.footer-links {/*Escritorio*/
+.footer-links {
   display: grid;
   grid-template-columns: repeat(5,1fr);
   gap: 25px;
@@ -482,7 +477,6 @@ flex: 1;
   transform: rotate(180deg);
 }
 .footer-acordeon summary::-webkit-details-marker {
-  /*ocultar marcador nativo*/
   display: none;
 }
 
@@ -537,24 +531,7 @@ flex: 1;
   z-index: 2;
 }
 
-
-/*@media (max-width: 600px) {
-  .contenedor-portada {
-    height: 380px;
-  }
-  .contenedor-sinopsis {
-    padding: 20px;
-  }
-  .contenedor-sinopsis h1 {
-    font-size: 28px;
-  }
-  .sinopsis-texto {
-    font-size: 14px; 
-  }
-  .btn-cine span {
-    font-size: 13px; 
-  }
-}*/
+/*******************************************************************************************/
 
 @media (max-width: 768px) {
   .contenedor-portada {
@@ -572,10 +549,6 @@ flex: 1;
   .btn-cine span {
     font-size: 13px; /* Achica el texto de ubicación en pantallas de celular */
   }
-
-  /*.grid-pelicula {
-    grid-template-columns: repeat(2, 1fr);
-  }*/
 
   .grid-pelicula {
     grid-template-columns: repeat(2, 1fr);

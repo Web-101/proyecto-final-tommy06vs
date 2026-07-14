@@ -40,7 +40,7 @@ h1, h2, h3, h4{
 #app{
     max-width: 1200px;
     margin: 0 auto;
-    border: 1px solid red;
+    border: none;
     box-sizing: border-box;
 }
 .contenedor-flex-principal {
@@ -49,16 +49,6 @@ h1, h2, h3, h4{
   box-sizing: border-box;
 }
 
-/*.contenedor-compra{
-    width: 1152px;
-    height: auto;
-    display: flex;
-    justify-content: space-between;
-    flex-direction: row;
-    gap: 24px;
-    box-sizing: inherit;
-    -webkit-box-pack: justify;
-}*/
 .bloque-formulario{
     flex: 1;
     padding: 40px;
@@ -80,23 +70,39 @@ h1, h2, h3, h4{
     margin-bottom: 25px;
 }
 .boton-pago{
-    width: 180px;
-    height: 60px;
-    background: #1a1816;
-    border: 1px solid #3e3e3e;
-    color: #ffffff;
-    border-radius: 14px;
-    font-weight: bold;
-    cursor: pointer;
+  width: 180px;
+  height: 60px;
+  background: #1a1816;
+  border: 1px solid #3e3e3e;
+  color: #ffffff;
+  border-radius: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 .boton-pago svg {
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
+}
+.boton-pago:hover {
+  border-color: #ff9000;
 }
 .boton-pago.activo{
     background-color: #000000;
-    border: 2px solid white;
+    border: 2px solid #ff9000;
+    color: #ff9000;
 }
+.oculto {
+  display: none !important;
+}
+.seccion-pago {
+  transition: all 0.3s ease;
+}
+
 
 .datos-personales, .informacion-pago, .datos-factura{
     margin-bottom: 20px;
@@ -136,15 +142,12 @@ h1, h2, h3, h4{
 
 /***************************************************/
 .bloque-resumen-fixed{
-    position: fixed;
-    right: 100px;
-    top: 81px;
-    bottom: 0;
-
+  position: fixed;
+  right: 100px;
+  top: 81px;
+  bottom: 0;
   width: 310px;
-
-  border-left: 1px solid rgb(103, 101, 99);
-  
+  border-left: 1px solid rgb(103, 101, 99, 0.6);
   /* Flexbox interno para empujar el botón al fondo */
   display: flex;
   flex-direction: column;
@@ -153,29 +156,18 @@ h1, h2, h3, h4{
   z-index: 5;
 }
 
-/*.resumen {
-    background: #ffffff;
-    color: #000000;
-    height: 100%;
-    border-radius: 12px;
-    display: flex;
-    justify-content: space-between;
-    flex-direction: column;
-    box-sizing: border-box;
-    overflow: hidden;
-}*/
 .contenido-scroll-resumen{
     padding: 30px 10px;
     overflow-y: auto;
     flex: 1;
 }
 
-.resumen h2{
+.bloque-resumen-fixed h2{
     font-size: 24px;
-    color: #000000;
+    color: #777777;
     margin-bottom: 25px;
 }
-.resumen h3{
+.bloque-resumen-fixed h3{
     font-size: 13px;
     color: #777777;
     margin-bottom: 10px;
@@ -185,17 +177,18 @@ h1, h2, h3, h4{
 }
 
 .pelicula{
-    display: flex;
-    gap:15px;
+  display: flex;
+  gap:15px;
 }
 .pelicula img {
-    width: 70px;
-    height: auto;
-    border-radius: 6px;
+  width: 100px;
+  height: auto;
+  border-radius: 6px;
 }
 .titulo-pelicula{
-    font-weight: bold;
-    margin: 0 0 5px 0;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+  letter-spacing: 2px;
 }
 .detalle-texto {
   font-size: 15px;
@@ -224,10 +217,10 @@ h1, h2, h3, h4{
 }
 
 .info-boton {
-    width: 100%;
-    height: 80px;
-    margin-top: auto;
+    width: 109%;
+    height: 110px;
     margin-left: -25px;
+    margin-top: 80px;
   }
 
   #btnContinuar {

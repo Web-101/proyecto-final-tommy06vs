@@ -1,0 +1,31 @@
+{
+  "name": "api-cartelera-cinehub",
+  "version": "1.0.0",
+  "description": "API REST para cartelera de cine - Proyecto Final - Web 1",
+  "keywords": [
+    "cine",
+    "cartelera",
+    "api",
+    "pelicula"
+  ],
+  "homepage": "https://github.com/Web-101/proyecto-final-tommy06vs#readme",
+  "bugs": {
+    "url": "https://github.com/Web-101/proyecto-final-tommy06vs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Web-101/proyecto-final-tommy06vs.git"
+  },
+  "license": "ISC",
+  "author": "TommVs2000",
+  "type": "commonjs",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

@@ -1,7 +1,7 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box; /*ayuda para el tamaño en movil*/
+  box-sizing: border-box;
 }
 body {
   background-color: #12100d;
@@ -42,7 +42,7 @@ body {
     color 0.3s ease,
     transform 0.2s ease;
 }
-/* Efecto opcional si quieres que brille o cambie al pasar el mouse */
+
 .perfil:hover,
 .menu-icon:hover {
   color: #ffffff;
@@ -135,10 +135,6 @@ body {
 }
 
 #detalle-container {
-  /*display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: start;
-  gap: 30px;*/
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -172,6 +168,9 @@ body {
   display: flex;
   justify-content: space-between;
   margin: 5px;
+}
+.contenedor-span .pelicula-duracion{
+  top: 0 !important;
 }
 .contenedor-imagen-poster .boton-link {
   position: absolute;
@@ -258,8 +257,8 @@ body {
   justify-content: space-between;
   text-align: center;
   align-items: center;
-  border-top: 1px solid red;
-  border-bottom: 1px solid red;
+  border-top: 1px solid #3e3e3e;
+  border-bottom: 1px solid #3e3e3e;
   padding: 15px;
   margin-top: 15px;
 }
@@ -268,7 +267,7 @@ body {
   justify-content: space-between;
   text-align: center;
   align-items: center;
-  border-bottom: 1px solid red;
+  border-bottom: 1px solid #3e3e3e;
   padding: 15px;
 }
 .estreno {
@@ -276,7 +275,7 @@ body {
   justify-content: space-between;
   text-align: center;
   align-items: center;
-  border-bottom: 1px solid red;
+  border-bottom: 1px solid #3e3e3e;
   padding: 15px;
 }
 .distribuidor {
@@ -284,35 +283,29 @@ body {
   justify-content: space-between;
   text-align: center;
   align-items: center;
-  border-bottom: 1px solid red;
+  border-bottom: 1px solid #3e3e3e;
   padding: 15px;
 }
 .actor-director {
   display: grid;
-  /* Mantiene las dos columnas iguales que ya tenías */
   grid-template-columns: repeat(2, 1fr); 
   gap: 15px;
   padding: 15px;
 }
 
 .actor-director h3 {
-  /* HACE QUE EL TÍTULO OCUPE LAS 2 COLUMNAS */
   grid-column: 1 / 3; 
-  
-  /* AGRANDA EL TAMAÑO DEL TÍTULO */
   font-size: 1.5rem; 
   margin-bottom: 5px;
   color: #eaeaea;
 }
 
-/* Estilo opcional para los subtítulos de las columnas */
 .grupo-lista h4 {
   font-size: 1.1rem;
   margin-bottom: 8px;
   color: #666;
 }
 
-/* Espaciado simple para los nombres que vayan abajo */
 .grupo-lista p {
   margin: 4px 0; 
 }
@@ -332,8 +325,9 @@ body {
   border-radius: 6px;
   text-align: center;
   font-size: 14px;
-
+  letter-spacing: 2px;
 }
+
 .dia-fecha:hover{
   background-color: #ff9000;
 }
@@ -403,28 +397,39 @@ body {
 /******************************************************************************/
 .grid-pelicula{
   display: flex;
-  gap: 5px;
+  gap: 10px;
   overflow-x: auto;
   scroll-behavior: smooth;
   scrollbar-width: none;
   padding-bottom: 10px;
+  cursor: grab;
+  user-select: none;
 }
 
 .grid-pelicula::-webkit-scrollbar{
   display: none;
 }
+.grid-pelicula:active{
+  cursor: grabbing;
+}
 
 .carta-pelicula{
-  flex: 0 0 300px;/*  ancho fijo */
+  flex: 0 0 270px;/*anchofijo*/
   border-radius: 12px;
   overflow: hidden;
-  width: 270px;
-  height: 532px;
+  height: 500px;
+  background: rgba(38, 34, 31, 0.6);
+  transition: transform 0.3s ease;
+}
+.carta-pelicula:hover{
+  transform: scale(1.03);
 }
 
 .carta-imagen{
+  position: relative;
   width: 100%;
   height: 100%;
+  overflow: hidden;
 }
 
 .carta-imagen img{
@@ -432,7 +437,6 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  object-position: 5%;
 }
 /************************************************************************/
 .carta-pelicula {
@@ -442,8 +446,6 @@ overflow: hidden;
 display: flex;
 flex-direction: column;
 }
-
-/* IMAGEN */
 
 .carta-imagen {
 position: relative;
@@ -457,8 +459,6 @@ height: 100%;
 object-fit: cover;
 display: block;
 }
-
-/* DURACIÓN */
 
 .pelicula-duracion {
 position: absolute;
@@ -474,7 +474,11 @@ font-weight: 500;
 }
 
 .carta-contenido {
-padding: 14px;
+  padding: 20px;
+  height: 23%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .titulo-clasificacion {
@@ -500,7 +504,7 @@ flex: 1;
   font-weight: 500;
   flex-shrink: 0;/*controlar el que nose encoja y se aplaste*/
   position: relative;
-  
+  text-transform: uppercase;
 }
 .clasificacion-oculto{
   display: none;
@@ -527,6 +531,126 @@ flex: 1;
   color: #ffffff;
   font-size: 14px;
 }
+
+/**********************************************************************/
+.carrusel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+}
+
+.grid-pelicula {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+  padding: 10px 5px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  flex: 1;
+  scroll-snap-type: x mandatory;
+}
+
+.grid-pelicula::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+.grid-pelicula:active {
+  cursor: grabbing;
+}
+
+.carta-pelicula {
+  flex: 0 0 270px;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 450px;
+  background: rgba(38, 34, 31, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  scroll-snap-align: start;
+}
+
+.carta-pelicula:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(255, 144, 0, 0.85);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.carrusel-btn:hover {
+  background: rgba(255, 144, 0, 1);
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 6px 20px rgba(255, 144, 0, 0.4);
+}
+
+.carrusel-btn:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.carrusel-btn svg {
+  width: 24px;
+  height: 24px;
+  stroke: white;
+  transition: transform 0.3s ease;
+}
+
+.carrusel-btn:hover svg {
+  transform: scale(1.1);
+}
+
+.carrusel-btn-prev {
+  left: -10px;
+}
+
+.carrusel-btn-next {
+  right: -10px;
+}
+
+.carrusel-indicadores {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 10px 0;
+}
+
+.carrusel-indicador {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.carrusel-indicador.activo {
+  background: #ff9000;
+  transform: scale(1.2);
+  box-shadow: 0 0 10px rgba(255, 144, 0, 0.5);
+}
+
+
 
 /**********************************************************************/
 .linea-footer {
@@ -689,13 +813,10 @@ flex: 1;
   .sinopsis-mobile, .horarios-mobile{
     display: block;
   }
-  /*.sinopsis-mobile summary, .horarios-mobile summary {
-    display: block;
-  }*/
 
-  /*seccion cartelera cartas, lista scroll*/
+
 .carta-pelicula{
-  flex: 0 0 200px;/*  ancho fijo */
+  flex: 0 0 200px;
   border-radius: 12px;
   overflow: hidden;
   width: 159px;
@@ -737,3 +858,47 @@ flex: 1;
   }
 }
 
+@media (max-width: 768px) {
+  .carrusel-btn {
+    width: 35px;
+    height: 35px;
+  }
+
+  .carrusel-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .carrusel-btn-prev {
+    left: 0;
+  }
+
+  .carrusel-btn-next {
+    right: 0;
+  }
+
+  .carta-pelicula {
+    flex: 0 0 200px;
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carrusel-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  .carta-pelicula {
+    flex: 0 0 160px;
+    height: 280px;
+  }
+
+  .carrusel-btn-prev {
+    left: -5px;
+  }
+
+  .carrusel-btn-next {
+    right: -5px;
+  }
+}

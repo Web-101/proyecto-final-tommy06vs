@@ -1,0 +1,31 @@
+[
+  {
+    "funcion_id": 210,
+    "asientos_ocupados": [
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "A10",
+      "A11",
+      "D31",
+      "E31",
+      "D30",
+      "E30",
+      "E29"
+    ]
+  },
+  {
+    "funcion_id": 410,
+    "asientos_ocupados": [
+      "K31",
+      "K30"
+    ]
+  },
+  {
+    "funcion_id": 20262210,
+    "asientos_ocupados": [
+      "D11"
+    ]
+  }
+]

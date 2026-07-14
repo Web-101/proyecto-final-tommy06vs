@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/confirmacion.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="imagen-logo">
+                <h2>Cinehub <span>+</span></h2>
+            </a>
+        </nav>
+
+    </header>
+    <main id="app">
+        <section class="contenedor">
+            <div class="bloque-confirmacion">
+                <div class="bloque-confirmacion bloque">
+                    <h1>Hola ${usuario!}</h1>
+                    <span>a continuacion veras el detalle de tu compra</span>
+                </div>
+                <div class="bloque-confirmacion bloque">
+                    <div class="codigoQr">
+                        <img src="assets/img/qrEnlace.jpg"
+                            alt="qr de confirmacion">
+                        <span>codigo de retiro: <h2 class="codigo-retiro">wjppjxm</h2></span>
+                    </div>
+                    <div>
+                        <h3>descripcion de la compra</h3>
+                        <span>4to anillo esq. Av. San Martin, Ventura mall 2do piso.</span>
+                        <p>pelicula: ${nombre_pelicula}</p>
+                        <p>fecha: fecha de la pelicula (sabado 11 de julio)</p>
+                        <p>hora: </p>
+                        <p>sala: sala 10</p>
+                        <p>butacas: ${A4,D6}</p>
+                        <p>fecha-compra: ${la fecha en la que se realizo la compra}</p>
+                    </div>
+                </div>
+                <div>
+                    <h3>Detalle de la compra</h3>
+                    <p>${total-entradas-compradas 2} · ${formato 2D} · ${total precio de entrada}</p>
+                </div>
+                <div>
+                    <h3>pasos para recoger tus entradas</h3>
+                    <p>.........</p>
+                </div>
+                <div>
+                    <button>aceptar comprovante</button>
+                    <br>
+                    <span class="descarga-comprobande">descargar comprobante</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/confirmacion/confirmacion.js"></script>
+</body>
+
+</html>

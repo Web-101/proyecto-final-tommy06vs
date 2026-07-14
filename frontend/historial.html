@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historial de Compras - CineHub+</title>
+  <link rel="stylesheet" href="css/historial.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <a href="index.html" class="imagen-logo">
+        <h2>Cinehub <span>+</span></h2>
+      </a>
+      <div class="header-info">
+        <span>Historial de Compras</span>
+        <span id="totalCompras">0 compras</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="historial-container">
+      <h1>Mis Compras</h1>
+      
+      <div id="lista-compras" class="lista-compras">
+      </div>
+
+      <div id="sin-compras" class="sin-compras" style="display: none;">
+        <div class="empty-state">
+          <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <h2>No hay compras registradas</h2>
+          <p>Aún no has realizado ninguna compra. ¡Explora nuestra cartelera y compra tus entradas!</p>
+          <a href="index.html" class="btn-ir-cartelera">Ir a la cartelera</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/historial/historial.js"></script>
+</body>
+</html>

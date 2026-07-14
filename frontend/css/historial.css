@@ -1,0 +1,336 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d0d0d;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/*****************************************************************************/
+header {
+  background: rgba(20, 20, 20, 0.95);
+  border-bottom: 1px solid #2a2a2a;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.imagen-logo {
+  text-decoration: none;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.imagen-logo:hover {
+  transform: scale(1.05);
+}
+
+.imagen-logo h2 {
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.imagen-logo span {
+  color: #ff9000;
+}
+
+.header-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.header-info span:first-child {
+  color: #fff;
+  font-weight: 600;
+}
+
+#totalCompras {
+  background: rgba(255, 144, 0, 0.15);
+  padding: 5px 15px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 144, 0, 0.3);
+  color: #ff9000;
+}
+
+/*****************************************************************************/
+.historial-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.historial-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.historial-container h1::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, #ff9000, transparent);
+}
+
+.lista-compras {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.compra-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 25px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.compra-card:hover {
+  border-color: #ff9000;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 40px rgba(255, 144, 0, 0.05);
+}
+
+.compra-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, #ff9000, #cc7200);
+  border-radius: 4px 0 0 4px;
+}
+
+.compra-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.compra-titulo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.compra-fecha {
+  font-size: 13px;
+  color: #888;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.compra-detalles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.detalle-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detalle-item .label {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #666;
+  letter-spacing: 0.5px;
+}
+
+.detalle-item .value {
+  font-size: 15px;
+  color: #ddd;
+}
+
+.detalle-item .value.highlight {
+  color: #ff9000;
+  font-weight: 600;
+}
+
+.compra-asientos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.compra-asientos .chip-asiento {
+  background: rgba(255, 144, 0, 0.15);
+  border: 1px solid rgba(255, 144, 0, 0.3);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #ff9000;
+  font-weight: 600;
+}
+
+.compra-qr {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #2a2a2a;
+}
+
+.compra-qr img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  background: #fff;
+  padding: 5px;
+}
+
+.compra-qr .codigo-retiro {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.compra-qr .codigo-retiro strong {
+  color: #ff9000;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.compra-total {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #2a2a2a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.compra-total .total-label {
+  font-size: 14px;
+  color: #888;
+}
+
+.compra-total .total-monto {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ff9000;
+}
+
+.sin-compras {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.empty-state {
+  text-align: center;
+  max-width: 400px;
+}
+
+.empty-state svg {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.empty-state h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: #888;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn-ir-cartelera {
+  display: inline-block;
+  padding: 12px 35px;
+  background: #ff9000;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-ir-cartelera:hover {
+  background: #ff7700;
+  transform: scale(1.05);
+  box-shadow: 0 5px 25px rgba(255, 144, 0, 0.3);
+}
+
+/*****************************************************************************/
+@media (max-width: 768px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  .imagen-logo h2 {
+    font-size: 22px;
+  }
+
+  .header-info span:first-child {
+    display: none;
+  }
+
+  .compra-detalles {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .compra-header {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .compra-titulo {
+    font-size: 18px;
+  }
+
+  .compra-qr {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .compra-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .compra-total .total-monto {
+    font-size: 20px;
+  }
+}
